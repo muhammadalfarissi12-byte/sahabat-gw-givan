@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Givan</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.card{
+    max-width:700px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+button{
+    margin-top:25px;
+    padding:14px 28px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#0f172a;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.hidden{
+    display:none;
+}
+
+.final{
+    margin-top:25px;
+    font-size:22px;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<!-- SECTION 1 -->
+<div class="card" id="section1">
+    <h1>HI GIVAN SAHABAT GW 🤝</h1>
+
+    <p>
+        Sebelum lanjut, pencet dulu lagu di bawah ini.
+    </p>
+
+    <audio id="lagu" controls>
+        <source src="alwaysforever.mp3" type="audio/mpeg">
+    </audio>
+
+    <br>
+
+    <button onclick="lanjut()">
+        Gw Udah Denger Lagunya
+    </button>
+</div>
+
+<!-- SECTION 2 -->
+<div class="card hidden" id="section2">
+    <h1>Untuk Lu, Giv.</h1>
+
+    <p>
+        Semangat ya UAS-nya hari ini.
+        Apapun yang lu jawab dan lu yakinin,
+        percaya sama gw, itu adalah hasil kerja keras lu sendiri.
+    </p>
+
+    <br>
+
+    <p>
+        Semalaman belajar, capek, begadang,
+        semua usaha itu nggak bakal sia-sia.
+        Dan apapun yang terjadi nanti,
+        gw tetap bangga sama lu kok, Giv.
+    </p>
+
+    <br>
+
+    <p>
+        Nggak semua orang kuat buat tetap jalan
+        pas lagi tertekan, tapi lu masih ada di sini,
+        masih berusaha, masih ngelawan rasa males,
+        rasa capek, dan rasa takut gagal.
+    </p>
+
+    <br>
+
+    <p>
+        Jadi kerjain aja semampu lu,
+        tenangin kepala,
+        percaya sama proses yang udah lu jalanin.
+    </p>
+
+    <div class="final">
+        Semangat ya dek abang. 👊<br><br>
+        — Faiz
+    </div>
+</div>
+
+<script>
+function lanjut(){
+    const lagu = document.getElementById("lagu");
+
+    if(lagu.paused){
+        alert("Pencet dan putar lagunya dulu, Giv 😎");
+        return;
+    }
+
+    document.getElementById("section1").classList.add("hidden");
+    document.getElementById("section2").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
